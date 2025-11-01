@@ -1,0 +1,1 @@
+Error: appears to be a Slow/Narrow SCSI-0 Interface problem

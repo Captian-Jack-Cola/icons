@@ -1,0 +1,1 @@
+Error: kernel panic: write-only-memory (/dev/wom0) capacity exceeded.

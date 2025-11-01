@@ -1,0 +1,1 @@
+Error: Just type 'mv * /dev/null'.

@@ -1,0 +1,1 @@
+Error: CPU-angle has to be adjusted because of vibrations coming from the nearby road

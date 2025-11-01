@@ -1,0 +1,1 @@
+Error: The UPS doesn't have a battery backup.

@@ -1,0 +1,1 @@
+Error: Jan 9 16:41:27 huber su: 'su root' succeeded for .... on /dev/pts/1

@@ -1,0 +1,1 @@
+Error: filesystem not big enough for Jumbo Kernel Patch

@@ -1,0 +1,1 @@
+Error: PCMCIA slave driver

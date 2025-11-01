@@ -1,0 +1,1 @@
+Error: disks spinning backwards - toggle the hemisphere jumper.

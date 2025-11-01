@@ -1,0 +1,1 @@
+Error: HTTPD Error 4004 : very old Intel cpu - insufficient processing power

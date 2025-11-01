@@ -1,0 +1,1 @@
+Error: ATM cell has no roaming feature turned on, notebooks can't connect

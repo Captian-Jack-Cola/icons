@@ -1,0 +1,1 @@
+Error: Plate voltage too low on demodulator tube

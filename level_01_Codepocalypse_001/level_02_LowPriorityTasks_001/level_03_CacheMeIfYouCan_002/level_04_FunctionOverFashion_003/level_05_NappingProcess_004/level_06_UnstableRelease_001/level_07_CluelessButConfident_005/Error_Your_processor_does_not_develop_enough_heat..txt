@@ -1,0 +1,1 @@
+Error: Your processor does not develop enough heat.

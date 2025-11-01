@@ -1,0 +1,1 @@
+Error: dynamic software linking table corrupted

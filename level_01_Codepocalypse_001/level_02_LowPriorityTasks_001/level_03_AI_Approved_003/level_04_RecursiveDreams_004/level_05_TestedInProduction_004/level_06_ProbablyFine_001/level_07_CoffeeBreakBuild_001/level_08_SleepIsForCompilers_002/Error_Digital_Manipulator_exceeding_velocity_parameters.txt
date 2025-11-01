@@ -1,0 +1,1 @@
+Error: Digital Manipulator exceeding velocity parameters

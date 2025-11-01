@@ -1,0 +1,1 @@
+Error: the AA battery in the wallclock sends magnetic interference

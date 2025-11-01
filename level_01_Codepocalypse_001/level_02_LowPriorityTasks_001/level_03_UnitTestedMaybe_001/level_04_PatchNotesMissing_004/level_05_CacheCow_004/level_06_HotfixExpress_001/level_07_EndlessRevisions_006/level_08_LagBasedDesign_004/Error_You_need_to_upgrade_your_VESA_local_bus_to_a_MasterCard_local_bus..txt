@@ -1,0 +1,1 @@
+Error: You need to upgrade your VESA local bus to a MasterCard local bus.

@@ -1,0 +1,1 @@
+Error: The monitor needs another box of pixels.

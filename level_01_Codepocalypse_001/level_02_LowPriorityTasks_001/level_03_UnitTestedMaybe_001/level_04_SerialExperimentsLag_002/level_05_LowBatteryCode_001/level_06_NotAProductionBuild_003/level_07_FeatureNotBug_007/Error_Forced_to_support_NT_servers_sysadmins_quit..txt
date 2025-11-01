@@ -1,0 +1,1 @@
+Error: Forced to support NT servers; sysadmins quit.

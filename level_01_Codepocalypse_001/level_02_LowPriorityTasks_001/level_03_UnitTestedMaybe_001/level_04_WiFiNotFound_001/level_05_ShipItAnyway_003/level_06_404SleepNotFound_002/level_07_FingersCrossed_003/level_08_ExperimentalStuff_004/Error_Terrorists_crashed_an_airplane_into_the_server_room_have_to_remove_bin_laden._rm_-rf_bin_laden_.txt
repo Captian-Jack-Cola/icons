@@ -1,0 +1,1 @@
+Error: Terrorists crashed an airplane into the server room, have to remove /bin/laden. (rm -rf /bin/laden)

@@ -1,0 +1,1 @@
+Error: Hot Java has gone cold

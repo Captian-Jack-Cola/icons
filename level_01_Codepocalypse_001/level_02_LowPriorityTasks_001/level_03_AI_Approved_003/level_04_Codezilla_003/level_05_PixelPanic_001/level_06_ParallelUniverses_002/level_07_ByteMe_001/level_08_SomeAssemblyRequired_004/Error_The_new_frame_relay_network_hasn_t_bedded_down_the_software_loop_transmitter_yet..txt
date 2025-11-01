@@ -1,0 +1,1 @@
+Error: The new frame relay network hasn't bedded down the software loop transmitter yet.

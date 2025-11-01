@@ -1,0 +1,1 @@
+Error: UPS interrupted the server's power
